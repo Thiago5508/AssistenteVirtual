@@ -1,0 +1,32 @@
+{
+  "name": "avatar-overlay",
+  "version": "1.0.0",
+  "main": "dist/main.js",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "yarn build && concurrently \"yarn start:electron:dist\" \"yarn start:ai\"",
+    "start:electron:dist": "electron .",
+    "start:ai": "node dist/ai-server.js",
+    "build": "tsc && xcopy src\\index.html dist\\ /Y && xcopy src\\assets dist\\assets\\ /E /I /Y"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@types/three": "^0.183.1",
+    "@types/ws": "^8.18.1",
+    "concurrently": "^9.2.1",
+    "electron": "^41.1.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@pixiv/three-vrm": "^3.5.1",
+    "@ricky0123/vad-web": "^0.0.30",
+    "dotenv": "^17.4.1",
+    "ffmpeg-static": "^5.3.0",
+    "openai": "^6.33.0",
+    "three": "^0.183.0",
+    "vite": "^8.0.8",
+    "ws": "^8.20.0"
+  }
+}

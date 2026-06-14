@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "src",
+    "module": "NodeNext",
+    "target": "ESNext",
+    "moduleResolution": "NodeNext", // Essencial para "type": "module"
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true, // Útil se precisar importar o package.json
+    "sourceMap": true,          // Ótimo para debugar no VS Code
+    "typeRoots": ["./src/types", "./node_modules/@types"],
+  },
+  "include": ["src", "src/ai-server.ts"]
+}

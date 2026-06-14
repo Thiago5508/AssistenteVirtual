@@ -1,0 +1,23 @@
+node_modules
+dist
+out
+build
+coverage
+.env
+*.log
+.DS_Store
+Thumbs.db
+venv
+# Modelos de IA (pastas pesadas)
+models/
+F5-TTS-pt-br/
+models
+F5-TTS-pt-br
+venv
+venv/
+# Arquivos de áudio gerados
+*.wav
+output.wav
+
+# Dependências
+node_modules/
